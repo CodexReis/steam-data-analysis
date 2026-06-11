@@ -19,3 +19,13 @@ Projeto desenvolvido para a disciplina de Programação para Dados.
 
 ```bash
 python main.py
+
+
+## O dataset original não foi incluído no repositório devido ao limite de tamanho do GitHub.
+
+Baixe o arquivo em:
+https://drive.google.com/drive/folders/1iSrASnt0vkSNjq66a3RVdy5adFiw5qqX
+
+Após o download, coloque o arquivo em:
+
+steam_games/data
